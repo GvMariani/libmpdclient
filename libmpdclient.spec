@@ -5,9 +5,9 @@
 
 Summary:	API library for interfacing MPD in the C, C++ & Objective C languages
 Name:	libmpdclient
-Version:	2.27
+Version:	2.28
 Release:	1
-Group:	System/Libraries
+Group:	Sound
 License:	BSD-3-Clause
 Url:		https://www.musicpd.org
 Source0:	https://www.musicpd.org/download/libmpdclient/2/%{name}-%{version}.tar.xz
@@ -26,7 +26,7 @@ Summary:	API library for interfacing MPD in the C, C++ & Objective C languages
 Group:		System/Libraries
 Provides:	%{name} = %{version}-%{release}
 %rename %{oldlibname}
-Recommends:	mpd >= 0.24.18
+Recommends:	mpd >= 0.25.1
 
 %description -n %{libname}
 A stable, documented, asynchronous API library for interfacing MPD in the C, 
